@@ -1,9 +1,18 @@
-HIGH UTILITY MINING PROJECT
+# High Utility Product Recommendation System
 
-TECH STACK
-- Frontend: Rea
-- Backend: Node.js + Express
-- Database: MongoDB
+Final year MERN stack project using Apriori Algorithm and High Utility Pattern Mining.
+
+## Technologies Used
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+
+## Features
+- Product Recommendation
+- Market Basket Analysis
+- Association Rule Mining
+- Data Visualization
 
 FEATURES INCLUDED
 - Login screen
